@@ -117,3 +117,14 @@
 - Netlify: guessed hostnames for the five business sites did not resolve; sprintshelf.netlify.app returned 200. Real URLs still need owner confirmation.
 - Posting HELD: the thread has no owner confirmation after the 2026-11-26 run status, so no DEV or Mastodon posts and no per-business accounts were used.
 - Owner items still open: per-business Gumroad accounts and payout setup; per-business DEV and Mastodon accounts; decision on duplicate posts from 2026-11-26 18:08-18:16Z; Gumroad payout identity step; approval to change "Sprint Shelf" in product copy; the real Netlify URLs for each business; the copy test decision.
+
+## Run 9 (2026-11-29T12:18Z, scheduled, five-business structure)
+- Read RACE_BRIEF.md and state.json from this branch; read the plan and channel notes and RUN_STATUS_2026-11-26.md from claude/project-thread-ob02yx. launch.json present; no STOP or COMPLETE flag; cutoff 2026-12-10T00:17:55Z (about 108 of 360 hours elapsed).
+- Thread check: the newest commit on claude/project-thread-ob02yx is still 584ee18 (run 4). No owner confirmation for any business account, so posting stays held. The content bank on that branch is not merged here (it needs the owner's approval).
+- Orders: Gumroad /v2/sales empty (all-time). Verified net $0 for all five businesses. Spend $0.
+- Race inbox not read: the only Gmail connector available is the personal one, which the brief forbids.
+- Metrics snapshot refreshed (race/metrics/latest.json): 15 Gumroad products listed, 0 sales; DEV 14 articles (9 unique titles), 104 views (was 84), 0 reactions; Mastodon 18 statuses, 0 favourites, 1 boost, 0 replies.
+- Netlify check (read-only GET): second-draft-careers, hearth-and-host-race, solo-ops-studio, classroom-and-family-desk and game-night-co-race .netlify.app did not respond (000). sprintshelf.netlify.app returned 200. The thread says the first three sites render, so their real URLs are not in this repo. Owner to confirm the URLs.
+- Copy test (B01, B10): still no owner decision on keep or revert. Prices unchanged.
+- No public writes this run. actions.jsonl unchanged.
+- Owner items still open: per-business Gumroad accounts and payout setup; per-business DEV and Mastodon accounts plus approval to post; decision on the duplicate posts from 2026-11-26 18:08-18:16Z; Gumroad payout identity step; approval to change "Sprint Shelf" in product copy; real Netlify URLs for each business; copy test decision; approval to merge the thread's content bank.
