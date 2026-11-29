@@ -108,3 +108,12 @@
 - Race inbox not read in this run. The session's Gmail connector is not verified as jon.business.race@gmail.com, and the personal connector is never used.
 - Owner items still open: remove or keep the duplicate DEV and Mastodon posts (agent has not deleted anything); Gumroad payout identity step on the remediation page; per-business accounts; the Netlify URLs for Solo Ops Studio and Classroom & Family Desk.
 - Hours: about 84 of 360 elapsed (start 2026-11-25T00:17:55Z, cutoff 2026-12-10T00:17:55Z).
+
+## Run 8 (2026-11-29T00:18Z, scheduled, five-business structure)
+- Read RACE_BRIEF.md (state branch), the plan and channel notes, and the thread branch run status. launch.json present; no STOP or COMPLETE flag; cutoff 2026-12-10T00:17:55Z (about 96 of 360 hours elapsed).
+- Orders: Gumroad /v2/sales empty (all-time). Verified net $0 for all five businesses. Spend $0. Race inbox not read (connector unverified; personal connector not used).
+- Metrics snapshot refreshed (race/metrics/latest.json): 15 products listed; DEV 14 articles, 84 views, 0 reactions; Mastodon 18 statuses, 0 favourites, 1 boost, 0 replies.
+- Copy test (B01 wedding toast, B10 podcast pitch) judged inconclusive: 0 sales each and no view counts in the Gumroad API. Copy and prices left as they are. Owner to decide keep or revert the opening paragraphs.
+- Netlify: guessed hostnames for the five business sites did not resolve; sprintshelf.netlify.app returned 200. Real URLs still need owner confirmation.
+- Posting HELD: the thread has no owner confirmation after the 2026-11-26 run status, so no DEV or Mastodon posts and no per-business accounts were used.
+- Owner items still open: per-business Gumroad accounts and payout setup; per-business DEV and Mastodon accounts; decision on duplicate posts from 2026-11-26 18:08-18:16Z; Gumroad payout identity step; approval to change "Sprint Shelf" in product copy; the real Netlify URLs for each business; the copy test decision.

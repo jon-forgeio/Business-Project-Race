@@ -18,6 +18,6 @@ Shared open items for all businesses:
 - Owner: Gumroad payout identity step (remediation page). Not handled by the agent.
 - Owner: DEV/Mastodon accounts per business, and approval in the thread before posting resumes.
 - Product copy still reads "Original work by Sprint Shelf". Needs owner approval to change to the business names, after the copy test ends.
-- Per-business Netlify sites: URLs not recorded in the repo; not verified in this run.
+- Per-business Netlify sites: URLs not recorded in the repo. Run 8 checked the guessed hostnames (second-draft-careers, hearth-and-host-race, solo-ops-studio, classroom-and-family-desk, game-night-co-race .netlify.app): none resolved. Owner to confirm the real URLs.
 
-Last updated 2026-11-28T12:18Z (run 7). Gumroad /v2/sales still empty; $0 verified net. Gumroad API now lists all 15 products. Posting still held (no owner confirmation in the thread). Run 7 made no public writes.
+Last updated 2026-11-29T00:18Z (run 8). Gumroad /v2/sales still empty; $0 verified net across all five businesses. Gumroad API lists all 15 products. Copy test (B01, B10) judged inconclusive: 0 sales each, no view data via API; no copy or price change. Posting still held (no owner confirmation in the thread). Run 8 made no public writes.
