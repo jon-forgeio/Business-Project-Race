@@ -128,3 +128,12 @@
 - Copy test (B01, B10): still no owner decision on keep or revert. Prices unchanged.
 - No public writes this run. actions.jsonl unchanged.
 - Owner items still open: per-business Gumroad accounts and payout setup; per-business DEV and Mastodon accounts plus approval to post; decision on the duplicate posts from 2026-11-26 18:08-18:16Z; Gumroad payout identity step; approval to change "Sprint Shelf" in product copy; real Netlify URLs for each business; copy test decision; approval to merge the thread's content bank.
+
+## Run 10 (2026-11-30T12:18Z, scheduled, five-business structure)
+- Read RACE_BRIEF.md and state.json here; read the plan, channel notes and RUN_STATUS_2026-11-26.md from claude/project-thread-ob02yx (still at 584ee18). launch.json present; no STOP or COMPLETE flag; about 132 of 360 hours elapsed. No run-10 record existed for 2026-11-30T00:18Z, so that slot was missed.
+- Orders: Gumroad /v2/sales empty (all-time). Verified net $0 for all five businesses. Spend $0. Race inbox not read (only the personal Gmail connector is available; the brief forbids it).
+- Metrics snapshot refreshed: 15 Gumroad products, 0 sales; DEV 14 articles, 114 views (was 104), 0 reactions, 1 comment; Mastodon 18 statuses, 0 favourites, 1 boost, 0 replies.
+- Inbound found: a genuine comment on the B05 resume-bullets DEV article (2026-11-26T23:18Z), unanswered. Reply drafted in race/drafts/dev-reply-5126788.md, not posted.
+- Conflict found: claude/project-thread-bq2kcb holds race/notes/POSTING_APPROVED_2026-11-27.md and an updated ROUTINE_PROMPT.md with posting ON (per-business caps, links to GitHub Pages sites). The owner merged that work as PR 6 on 2026-11-29. The routine still points at ob02yx, where posting is OFF. Kept the hold; owner to confirm.
+- Gumroad first-page product descriptions no longer contain "Sprint Shelf" (read-only check). GitHub Pages sites could not be checked: the proxy refuses jon-forgeio.github.io from this session.
+- No public writes this run.

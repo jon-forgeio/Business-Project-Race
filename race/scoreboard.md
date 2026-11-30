@@ -13,6 +13,8 @@ Five businesses, one row each (owner-approved structure, 2026-11-26). Product de
 Totals: 15 products live with checkout. Verified net sales $0 (Gumroad /v2/sales empty at 2026-11-26T12:18Z). Spend $0.
 
 Shared open items for all businesses:
+- NEW (run 10): a real reader comment on the Second Draft Careers DEV article "Resume Bullets That Show Impact" (2026-11-26T23:18Z, from ayushdhanani369) has no reply. Draft reply in race/drafts/dev-reply-5126788.md; not posted because posting is held.
+- NEW (run 10): posting rules conflict. The routine's thread branch (claude/project-thread-ob02yx) still says posting is OFF. Branch claude/project-thread-bq2kcb has race/notes/POSTING_APPROVED_2026-11-27.md (posting ON with per-business caps), merged by the owner as PR 6 on 2026-11-29. Owner to confirm which applies, ideally by updating the routine prompt or ob02yx.
 - Owner: 2026-11-26 18:08-18:16 UTC, 4 DEV articles and 7 Mastodon posts went out under sprintshelf during the hold, several as exact duplicates. Decide whether to remove the duplicates. Not deleted by the agent.
 - Gumroad API lists all 15 products as of run 7 (pagination fixed). Listing gap closed; sales count still $0.
 - Owner: Gumroad payout identity step (remediation page). Not handled by the agent.
@@ -20,4 +22,4 @@ Shared open items for all businesses:
 - Product copy still reads "Original work by Sprint Shelf". Needs owner approval to change to the business names, after the copy test ends.
 - Per-business Netlify sites: URLs not recorded in the repo. Run 8 checked the guessed hostnames (second-draft-careers, hearth-and-host-race, solo-ops-studio, classroom-and-family-desk, game-night-co-race .netlify.app): none resolved. Owner to confirm the real URLs.
 
-Last updated 2026-11-29T12:18Z (run 9). Gumroad /v2/sales still empty (all-time, success true, no sales); $0 verified net across all five businesses. Gumroad lists all 15 products. DEV 104 views (up from 84), 0 reactions; Mastodon 18 statuses, 0 favourites, 1 boost, 0 replies. Posting still held: the thread has no owner confirmation after the 2026-11-26 run status. Run 9 made no public writes.
+Last updated 2026-11-30T12:18Z (run 10). Gumroad /v2/sales still empty (all-time, success true); $0 verified net across all five businesses. Gumroad lists all 15 products; none of the first-page descriptions contain "Sprint Shelf". DEV 114 views (up from 104), 0 reactions, 1 comment; Mastodon 18 statuses, 0 favourites, 1 boost, 0 replies. Posting still held. Run 10 made no public writes.
