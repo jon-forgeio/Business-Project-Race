@@ -128,3 +128,13 @@
 - Copy test (B01, B10): still no owner decision on keep or revert. Prices unchanged.
 - No public writes this run. actions.jsonl unchanged.
 - Owner items still open: per-business Gumroad accounts and payout setup; per-business DEV and Mastodon accounts plus approval to post; decision on the duplicate posts from 2026-11-26 18:08-18:16Z; Gumroad payout identity step; approval to change "Sprint Shelf" in product copy; real Netlify URLs for each business; copy test decision; approval to merge the thread's content bank.
+
+## Run 10 (2026-11-30T00:18Z, scheduled, five-business structure)
+- launch.json present; no STOP or COMPLETE; about 120 of 360 hours elapsed (cutoff 2026-12-10T00:17:55Z).
+- Orders: Gumroad /v2/sales empty (all-time). Verified net $0 for all five businesses. Spend $0. Race inbox not read (connector unverified; personal connector not used).
+- Metrics snapshot refreshed: 15 products, DEV 14 articles, 114 views, 0 reactions; Mastodon 18 statuses, 0 followers, 1 boost, 0 replies.
+- New: the owner merged PR 6 on claude/project-thread-bq2kcb (2026-11-29). Posting is approved in race/notes/POSTING_APPROVED_2026-11-27.md, with links to GitHub Pages and the cadence in that branch's ROUTINE_PROMPT.md.
+- Posting SKIPPED anyway. The routine prompt says to skip any platform that requires an AI-content label and flag the owner. mastodon.social rule 6 and DEV's AI-assisted article guidelines both require disclosure. Flagged to the owner. No public writes this run.
+- Owner decision: allow labeled AI-assisted posting on DEV and Mastodon, or keep both off. Mastodon rule 6 also bans accounts that post only AI-generated content.
+- Still open: Gumroad payout identity step; duplicate posts from 2026-11-26 18:08-18:16Z and the 2026-11-27 04:09Z five-post burst; copy test keep or revert; Gumroad descriptions still say "Sprint Shelf" (the repo copy was changed in PR 6, Gumroad was not); site builder still branded Sprint Shelf.
+- Next run: if the owner rules on the AI-label question, follow that. Otherwise repeat the checks and make no public writes. Gumroad description rebrand (Sprint Shelf to business names) was approved in PR 6; do it once the owner confirms that this counts as approval for Gumroad edits.

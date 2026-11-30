@@ -145,7 +145,7 @@
  ],
  "verified_net_sales_usd": 0,
  "spend_usd": 0,
- "last_run_utc": "2026-11-29T00:18Z",
+ "last_run_utc": "2026-11-30T00:18:35Z",
  "run_count": 8,
  "verification": {
   "state_rw": "pass",
@@ -163,7 +163,8 @@
   "Gumroad product copy still says 'Original work by Sprint Shelf'. Changing it to the business names is a public edit; needs owner approval, and waits until the B01/B10 copy test is judged (about 2026-11-29).",
   "Per-business Netlify site URLs are not recorded in the repo and could not be verified from this run. The only site in state is sprintshelf.netlify.app (200 at 2026-11-26T12:18Z).",
   "Gumroad API now lists all 15 products (pagination fixed in race/tools/metrics.py, run 7). Storefront and API match; the old 10-vs-15 gap is closed.",
-  "Per-business Gumroad accounts: owner says they exist (RUN_STATUS_2026-11-26), but none is verified and all 15 products sit in one store (businessrace.gumroad.com). Owner to confirm."
+  "Per-business Gumroad accounts: owner says they exist (RUN_STATUS_2026-11-26), but none is verified and all 15 products sit in one store (businessrace.gumroad.com). Owner to confirm.",
+  "2026-11-30: DEV and Mastodon skipped; both require an AI-content label, so the routine rule says skip and flag the owner."
  ],
  "business_groups": {
   "Second Draft Careers": {
