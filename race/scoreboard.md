@@ -22,4 +22,4 @@ Shared open items for all businesses:
 - Product copy still reads "Original work by Sprint Shelf". Needs owner approval to change to the business names, after the copy test ends.
 - Per-business Netlify sites: URLs not recorded in the repo. Run 8 checked the guessed hostnames (second-draft-careers, hearth-and-host-race, solo-ops-studio, classroom-and-family-desk, game-night-co-race .netlify.app): none resolved. Owner to confirm the real URLs.
 
-Last updated 2026-11-30T12:18Z (run 10). Gumroad /v2/sales still empty (all-time, success true); $0 verified net across all five businesses. Gumroad lists all 15 products; none of the first-page descriptions contain "Sprint Shelf". DEV 114 views (up from 104), 0 reactions, 1 comment; Mastodon 18 statuses, 0 favourites, 1 boost, 0 replies. Posting still held. Run 10 made no public writes.
+Last updated 2026-12-01T00:18Z (run 11). Gumroad /v2/sales still empty; $0 verified net across all five businesses; 15 products listed. Posting still held (no owner confirmation on ob02yx). Run 11 made no public writes.
