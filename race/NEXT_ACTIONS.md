@@ -137,3 +137,8 @@
 - Conflict found: claude/project-thread-bq2kcb holds race/notes/POSTING_APPROVED_2026-11-27.md and an updated ROUTINE_PROMPT.md with posting ON (per-business caps, links to GitHub Pages sites). The owner merged that work as PR 6 on 2026-11-29. The routine still points at ob02yx, where posting is OFF. Kept the hold; owner to confirm.
 - Gumroad first-page product descriptions no longer contain "Sprint Shelf" (read-only check). GitHub Pages sites could not be checked: the proxy refuses jon-forgeio.github.io from this session.
 - No public writes this run.
+
+## Run 13 (2026-12-03T00:18Z, scheduled, five-business structure)
+- launch.json present; no STOP or COMPLETE; about 192 of 360 hours elapsed. Thread branch ob02yx unchanged (584ee18): posting stays held.
+- Orders: Gumroad /v2/sales empty. Verified net $0 for all five businesses. Spend $0. Race inbox not read (only the personal Gmail connector is available; forbidden).
+- Metrics snapshot refreshed. No public writes. Owner items unchanged (see scoreboard).
