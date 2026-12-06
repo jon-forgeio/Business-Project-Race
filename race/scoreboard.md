@@ -4,11 +4,11 @@ Five businesses, one row each (owner-approved structure, 2026-11-26). Product de
 
 | Business | Products live (checkout) | Verified net | Status | Posting | Open items |
 |---|---|---|---|---|---|
-| Second Draft Careers | 4: B03, B05, B10, B15 | $0 | ALERT: product pages 404 (run 15) | held (no own DEV/Mastodon account yet) | B10 copy test, judge about 2026-11-29; B05 is a service (email delivery within 48h) |
-| Hearth & Host | 5: B01, B04, B09, B12, B13 | $0 | ALERT: product pages 404 (run 15) | held | B01 copy test, judge about 2026-11-29 |
-| Solo Ops Studio | 3: B02, B06, B08 | $0 | ALERT: product pages 404 (run 15) | held | B06 is a service (email delivery within 48h) |
-| Classroom & Family Desk | 2: B07, B11 | $0 | ALERT: product pages 404 (run 15) | held | none |
-| Game Night Co | 1: B14 | $0 | ALERT: product pages 404 (run 15) | held | weakest fit; owner may merge into Hearth & Host |
+| Second Draft Careers | 4: B03, B05, B10, B15 | $0 | ALERT: product pages 404 (run 16) | held (no own DEV/Mastodon account yet) | B10 copy test, judge about 2026-11-29; B05 is a service (email delivery within 48h) |
+| Hearth & Host | 5: B01, B04, B09, B12, B13 | $0 | ALERT: product pages 404 (run 16) | held | B01 copy test, judge about 2026-11-29 |
+| Solo Ops Studio | 3: B02, B06, B08 | $0 | ALERT: product pages 404 (run 16) | held | B06 is a service (email delivery within 48h) |
+| Classroom & Family Desk | 2: B07, B11 | $0 | ALERT: product pages 404 (run 16) | held | none |
+| Game Night Co | 1: B14 | $0 | ALERT: product pages 404 (run 16) | held | weakest fit; owner may merge into Hearth & Host |
 
 Totals: 15 products live with checkout. Verified net sales $0 (Gumroad /v2/sales empty at 2026-11-26T12:18Z). Spend $0.
 
@@ -22,4 +22,4 @@ Shared open items for all businesses:
 - Product copy still reads "Original work by Sprint Shelf". Needs owner approval to change to the business names, after the copy test ends.
 - Per-business Netlify sites: URLs not recorded in the repo. Run 8 checked the guessed hostnames (second-draft-careers, hearth-and-host-race, solo-ops-studio, classroom-and-family-desk, game-night-co-race .netlify.app): none resolved. Owner to confirm the real URLs.
 
-Last updated 2026-12-05T00:20Z (run 15). ALERT: Gumroad API now lists 0 products, all 15 product pages 404, Netlify site 404, Mastodon shows 0 statuses. $0 verified net. No public writes; posting held. Owner to check Gumroad and Netlify dashboards.
+Last updated 2026-12-06T00:20Z (run 16). ALERT persists: Gumroad 0 products/0 sales, product pages 404, Netlify 404, Mastodon 0 statuses, and DEV now shows all 14 articles unpublished. $0 verified net. No public writes. Cutoff 2026-12-10T00:17:55Z. Owner to check accounts.
