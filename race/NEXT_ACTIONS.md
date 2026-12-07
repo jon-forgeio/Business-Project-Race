@@ -142,3 +142,7 @@
 - launch.json present; no STOP or COMPLETE; about 192 of 360 hours elapsed. Thread branch ob02yx unchanged (584ee18): posting stays held.
 - Orders: Gumroad /v2/sales empty. Verified net $0 for all five businesses. Spend $0. Race inbox not read (only the personal Gmail connector is available; forbidden).
 - Metrics snapshot refreshed. No public writes. Owner items unchanged (see scoreboard).
+
+## Run 17 (2026-12-07T00:18Z, scheduled)
+- Outage unchanged from run 16: Gumroad 0 products/0 sales, product URLs 404, Netlify site 404, Mastodon 0 statuses, DEV 14 articles 0 published. Verified net $0, spend $0.
+- No public writes, nothing recreated (new stores/sites need owner approval; posting hold still in effect). Cutoff 2026-12-10T00:17:55Z.

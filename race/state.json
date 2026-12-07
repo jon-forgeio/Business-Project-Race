@@ -145,8 +145,8 @@
  ],
  "verified_net_sales_usd": 0,
  "spend_usd": 0,
- "last_run_utc": "2026-12-06T00:20Z",
- "run_count": 16,
+ "last_run_utc": "2026-12-07T00:20Z",
+ "run_count": 17,
  "verification": {
   "state_rw": "pass",
   "gumroad_api": "pass (run 7: 15 of 15 products listed with pagination; /v2/sales empty)",
@@ -157,6 +157,7 @@
   "race_inbox": "not checked in run 7 (the Gmail connector in this session is not verified as jon.business.race@gmail.com; personal Gmail is never used)"
  },
  "blockers": [
+  "ALERT 2026-12-07T00:18Z (run 17): unchanged. Gumroad API 0 products/0 sales; product URLs 404; Netlify site id 1f4c2caf... returns 404 (site gone); Mastodon 0 statuses; DEV 14 articles, 0 published. Cutoff 2026-12-10T00:17:55Z (~3 days). No public writes; nothing recreated (needs owner approval).",
   "ALERT 2026-12-06T00:18Z (run 16): unchanged and wider. Gumroad API 0 products/0 sales; product URLs 404; sprintshelf.netlify.app 404; Mastodon 0 statuses; DEV now shows 14 articles, 0 published (run 15 saw them live). Cutoff is 2026-12-10T00:17:55Z. Owner must check Gumroad, Netlify, DEV, Mastodon accounts. Agent made no changes and recreated nothing (new stores/sites need owner approval).",
   "ALERT 2026-12-05T00:18Z: Gumroad API lists 0 products and 0 sales; all 15 product URLs return 404; netlify site returns 404; Mastodon account shows 0 statuses. Cause unknown (products unpublished/deleted, account change, or credential now pointing at a different store). Owner to check Gumroad dashboard and Netlify. Agent made no changes.",
   "UNEXPLAINED POSTS 2026-11-26 18:08-18:16Z: 4 DEV articles and 7 Mastodon posts went out under sprintshelf during the posting hold. Several are exact duplicates (2 DEV titles twice; 3 Mastodon texts sent 2-3 times). Cause not recorded. Owner to decide on removing duplicates; the agent has not deleted anything.",
