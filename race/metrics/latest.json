@@ -1,127 +1,6 @@
 {
- "generated_utc": "2026-11-28T00:19:16Z",
- "gumroad_products": [
-  {
-   "name": "LinkedIn Headline and About Section Template Kit",
-   "published": true,
-   "price": "$12",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/vlbte"
-  },
-  {
-   "name": "Fantasy League Commissioner Kit: Rules, Draft Night, Payouts",
-   "published": true,
-   "price": "$7",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/pdklnr"
-  },
-  {
-   "name": "Newborn First-Month Household Schedule (Non-Medical)",
-   "published": true,
-   "price": "$8",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/fehfmm"
-  },
-  {
-   "name": "Moving-Day Checklist and 8-Week Timeline",
-   "published": true,
-   "price": "$7",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/sditqz"
-  },
-  {
-   "name": "Scholarship Essay Outliner: 8 Prompt Types, Step by Step",
-   "published": true,
-   "price": "$8",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/qotlkq"
-  },
-  {
-   "name": "Podcast Guest Pitch Email Pack (6 Templates and a Tracker)",
-   "published": true,
-   "price": "$9",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/dtmjky"
-  },
-  {
-   "name": "Pet Sitter Client Pack: Intake, Care Sheet, Daily Updates",
-   "published": true,
-   "price": "$10",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/btanaj"
-  },
-  {
-   "name": "Freelancer Client Onboarding Pack (Intake, Kickoff, Handoff)",
-   "published": true,
-   "price": "$11",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/stcfjq"
-  },
-  {
-   "name": "23 Teacher Prompts for Parent Emails and Progress Notes",
-   "published": true,
-   "price": "$8",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/sotpbv"
-  },
-  {
-   "name": "Shop Listing Rewrite: 5 Product Listings, Back in 48 Hours",
-   "published": true,
-   "price": "$24",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/apfxk"
-  },
-  {
-   "name": "Resume Bullet Rewrite: 10 Bullets, Back in 48 Hours",
-   "published": true,
-   "price": "$19",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/coiyeb"
-  },
-  {
-   "name": "Short-Term Rental Guest Message Pack (21 Templates)",
-   "published": true,
-   "price": "$9",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/upakjg"
-  },
-  {
-   "name": "Layoff Week One: The 7-Day Job Search Restart Plan",
-   "published": true,
-   "price": "$9",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/nhxmzf"
-  },
-  {
-   "name": "Etsy Digital Product Shop SOP Pack (12 Checklists)",
-   "published": true,
-   "price": "$12",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/ovfudt"
-  },
-  {
-   "name": "The 10-Minute Wedding Toast Kit",
-   "published": true,
-   "price": "$7",
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "url": "https://businessrace.gumroad.com/l/rtbyanv"
-  }
- ],
+ "generated_utc": "2026-12-09T00:17:58Z",
+ "gumroad_products": [],
  "gumroad_sales_listed": 0,
  "dev_articles": [
   {
@@ -135,7 +14,7 @@
   {
    "id": 5129304,
    "title": "How to Write a Parent Email About a Behavior Concern Without Sounding Alarmed",
-   "views": 0,
+   "views": 20,
    "reactions": 0,
    "comments": 0,
    "url": "https://dev.to/sprintshelf/how-to-write-a-parent-email-about-a-behavior-concern-without-sounding-alarmed-3ach"
@@ -159,7 +38,7 @@
   {
    "id": 5129271,
    "title": "Resume Bullets That Show Impact: A Three-Part Rewrite You Can Do Tonight",
-   "views": 0,
+   "views": 10,
    "reactions": 0,
    "comments": 0,
    "url": "https://dev.to/sprintshelf/resume-bullets-that-show-impact-a-three-part-rewrite-you-can-do-tonight-4okf"
@@ -191,7 +70,7 @@
   {
    "id": 5126788,
    "title": "Resume Bullets That Show Impact: A Three-Part Rewrite You Can Do Tonight",
-   "views": 13,
+   "views": 44,
    "reactions": 0,
    "comments": 1,
    "url": "https://dev.to/sprintshelf/resume-bullets-that-show-impact-a-three-part-rewrite-you-can-do-tonight-2mn"
@@ -231,7 +110,7 @@
   {
    "id": 5112206,
    "title": "A 9-Question Intake Questionnaire That Saves Freelancers From Scope Creep",
-   "views": 10,
+   "views": 20,
    "reactions": 0,
    "comments": 0,
    "url": "https://dev.to/sprintshelf/a-9-question-intake-questionnaire-that-saves-freelancers-from-scope-creep-3hd3"
@@ -239,134 +118,7 @@
  ],
  "mastodon": {
   "followers": 0,
-  "statuses": 18
+  "statuses": 0
  },
- "mastodon_posts": [
-  {
-   "id": "117686438947270624",
-   "url": "https://mastodon.social/@sprintshelf/117686438947270624",
-   "favourites": 0,
-   "boosts": 1,
-   "replies": 0
-  },
-  {
-   "id": "117686438852412365",
-   "url": "https://mastodon.social/@sprintshelf/117686438852412365",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117686438733280572",
-   "url": "https://mastodon.social/@sprintshelf/117686438733280572",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117686438642954300",
-   "url": "https://mastodon.social/@sprintshelf/117686438642954300",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117686438529040727",
-   "url": "https://mastodon.social/@sprintshelf/117686438529040727",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117684110134276839",
-   "url": "https://mastodon.social/@sprintshelf/117684110134276839",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117684105753558824",
-   "url": "https://mastodon.social/@sprintshelf/117684105753558824",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117684101374440155",
-   "url": "https://mastodon.social/@sprintshelf/117684101374440155",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117684093855631061",
-   "url": "https://mastodon.social/@sprintshelf/117684093855631061",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117684089463553247",
-   "url": "https://mastodon.social/@sprintshelf/117684089463553247",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117684083091481412",
-   "url": "https://mastodon.social/@sprintshelf/117684083091481412",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117684078704956365",
-   "url": "https://mastodon.social/@sprintshelf/117684078704956365",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117681492827508195",
-   "url": "https://mastodon.social/@sprintshelf/117681492827508195",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117679871298204022",
-   "url": "https://mastodon.social/@sprintshelf/117679871298204022",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117679871272211338",
-   "url": "https://mastodon.social/@sprintshelf/117679871272211338",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117674806348212507",
-   "url": "https://mastodon.social/@sprintshelf/117674806348212507",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117674688608858440",
-   "url": "https://mastodon.social/@sprintshelf/117674688608858440",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  },
-  {
-   "id": "117674622797209556",
-   "url": "https://mastodon.social/@sprintshelf/117674622797209556",
-   "favourites": 0,
-   "boosts": 0,
-   "replies": 0
-  }
- ]
+ "mastodon_posts": []
 }

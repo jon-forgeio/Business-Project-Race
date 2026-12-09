@@ -8,7 +8,7 @@
 | Classroom & Family Desk | B07, B11 | $0 | live with checkout | [B07](https://businessrace.gumroad.com/l/sotpbv), [B11](https://businessrace.gumroad.com/l/qotlkq) |
 | Game Night Co | B14 | $0 | live with checkout | [B14](https://businessrace.gumroad.com/l/pdklnr) |
 
-Last updated 2026-11-28T00:20:00Z (run 4). Gumroad: 15 products, 0 sales (/v2/sales empty).
+Last updated 2026-12-09T00:25:00Z (run 5). Gumroad: 0 sales (/v2/sales empty). Posting hold still in effect; no new owner approval found, so no DEV or Mastodon posts. Cutoff 2026-12-10T00:17:55Z; next run does final reconcile.
 
 Open items:
 - All 15 products are in the single existing `businessrace` Gumroad store. Per-business stores are not verified; none created by the routine.
