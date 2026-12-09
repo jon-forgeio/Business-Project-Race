@@ -22,4 +22,4 @@ Shared open items for all businesses:
 - Product copy still reads "Original work by Sprint Shelf". Needs owner approval to change to the business names, after the copy test ends.
 - Per-business Netlify sites: URLs not recorded in the repo. Run 8 checked the guessed hostnames (second-draft-careers, hearth-and-host-race, solo-ops-studio, classroom-and-family-desk, game-night-co-race .netlify.app): none resolved. Owner to confirm the real URLs.
 
-Last updated 2026-12-07T12:20Z (run 18). ALERT persists: Gumroad 0 products/0 sales, Netlify 404, Mastodon 0 statuses, DEV 14 articles all unpublished. $0 verified net. No public writes. Cutoff 2026-12-10T00:17:55Z. Owner to check accounts.
+Last updated 2026-12-09T12:25Z (run 19). ALERT persists: Gumroad 0 products/0 sales, product pages 404, Netlify 404, Mastodon 0 statuses, DEV 14 articles all unpublished. $0 verified net. No public writes (nothing live to link; posting held). Cutoff 2026-12-10T00:17:55Z. After cutoff: write DAY15_REPORT.md and COMPLETE.
